@@ -6,6 +6,7 @@ An interactive Excel dashboard analyzing employee attrition across 600 employee 
 
 ### 1. Data Cleaning & Preparation
 - Reviewed and prepared the dataset for analysis.
+- Identified 32 potential outliers in MonthlySalary using the IQR method. Retained these values without modification, as they may represent valid salary differences across job levels.
 - Created calculated columns using Excel formulas:
   - Attrition Flag
   - Employment Status
@@ -32,7 +33,9 @@ An interactive Excel dashboard analyzing employee attrition across 600 employee 
 ## Dashboard Preview
 ![Workforce Overview](Images/workforce-overview-screenshot.png)
 
+
 ![Attrition Analysis](Images/attrition-analysis-screenshot.png)
+
 
 ![Executive Summary](Images/Executive-summary.png)
 
