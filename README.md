@@ -31,6 +31,8 @@ An interactive Excel dashboard analyzing employee attrition across 600 employee 
 
 ## Dashboard Preview
 ![Workforce Overview](Images/workforce-overview-screenshot.png)
+![Attrition Analysis](Images/attrition-analysis-screenshot.png)
+![Executive Summary](Images/Executive-summary.png)
 
 ## Key Findings
 
