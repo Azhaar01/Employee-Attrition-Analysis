@@ -30,7 +30,7 @@ An interactive Excel dashboard analyzing employee attrition across 600 employee 
 - Developed recommendations to support employee retention decisions.
 
 ## Dashboard Preview
-[Workforce Overview](https://github.com/Azhaar01/Employee-Attrition-Analysis/blob/main/Images/workforce-overview-screenshot.png)
+![Workforce Overview](Images/workforce-overview-screenshot.png)
 
 ## Key Findings
 
